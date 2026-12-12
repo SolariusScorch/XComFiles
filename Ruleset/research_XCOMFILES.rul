@@ -5369,6 +5369,7 @@ research:
       - STR_ETRACE
       - STR_MIB_MUDRANGER
       - STR_SCARAB
+      - STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
     listOrder: 47120
   - name: STR_SECRET_FILES_3
     cost: 3
@@ -19239,6 +19240,13 @@ research:
       - STR_STORM
       - STR_ZSRR_BIO_ENHANCEMENT
     listOrder: 180270
+  - name: STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
+    cost: 10
+    points: 100
+    dependencies:
+      - STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
+    getOneFree:
+      - STR_ZSRR_BIO_ENHANCEMENT
   - name: STR_XCOM_ENHANCEMENT
     requiresBaseFunc: [BIOLAB]
     cost: 100
@@ -21664,6 +21672,8 @@ research:
         - STR_ALIEN_COLONY
       STR_COUNCIL_OF_EARTH:
         - STR_COUNCIL_POWER_CHAIN
+      STR_ZSRR_BIO_ENHANCEMENT:
+        - STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
     listOrder: 150840
   - name: STR_HYBRID_ENVOY
     requiresBaseFunc: [INTLAB]
@@ -21756,6 +21766,8 @@ research:
         - STR_ALIEN_COLONY
       STR_COUNCIL_OF_EARTH:
         - STR_COUNCIL_POWER_CHAIN
+      STR_ZSRR_BIO_ENHANCEMENT:
+        - STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
     listOrder: 150848
   - name: STR_HYBRID_DIPLOMAT
     requiresBaseFunc: [INTLAB]
@@ -21854,6 +21866,8 @@ research:
         - STR_ALIEN_COLONY
       STR_COUNCIL_OF_EARTH:
         - STR_COUNCIL_POWER_CHAIN
+      STR_ZSRR_BIO_ENHANCEMENT:
+        - STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
     listOrder: 150850
   - name: STR_ALIEN_DRONE_TERRORIST
     cost: 60
@@ -22232,6 +22246,8 @@ research:
         - STR_ZOMBIE_INFECTOR_TERRORIST
       STR_COUNCIL_OF_EARTH:
         - STR_COUNCIL_POWER_CHAIN
+      STR_ZSRR_BIO_ENHANCEMENT:
+        - STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
     listOrder: 146020
   - name: STR_MIB_XENOTECHNOLOGIST
     requiresBaseFunc: [INTLAB]
@@ -22346,6 +22362,8 @@ research:
         - STR_ZOMBIE_INFECTOR_TERRORIST
       STR_COUNCIL_OF_EARTH:
         - STR_COUNCIL_POWER_CHAIN
+      STR_ZSRR_BIO_ENHANCEMENT:
+        - STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
     listOrder: 146090
   - name: STR_MIB_EXECUTOR
     requiresBaseFunc: [INTLAB]
@@ -22461,6 +22479,8 @@ research:
         - STR_STAFF_037
       STR_COUNCIL_OF_EARTH:
         - STR_COUNCIL_POWER_CHAIN
+      STR_ZSRR_BIO_ENHANCEMENT:
+        - STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
     listOrder: 146010
   - name: STR_MIB_COORDINATOR
     requiresBaseFunc: [INTLAB]
@@ -22588,6 +22608,8 @@ research:
         - STR_STAFF_037
       STR_COUNCIL_OF_EARTH:
         - STR_COUNCIL_POWER_CHAIN
+      STR_ZSRR_BIO_ENHANCEMENT:
+        - STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
     listOrder: 146040
   - name: STR_MIB_PSI_OPS
     requiresBaseFunc: [INTLAB]
@@ -22711,6 +22733,8 @@ research:
         - STR_STAFF_037
       STR_COUNCIL_OF_EARTH:
         - STR_COUNCIL_POWER_CHAIN
+      STR_ZSRR_BIO_ENHANCEMENT:
+        - STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
     listOrder: 146060
   - name: STR_MIB_PILOT
     requiresBaseFunc: [INTLAB]
@@ -23205,6 +23229,8 @@ research:
         - STR_THE_LUNAR_TRAIL
       STR_COUNCIL_OF_EARTH:
         - STR_COUNCIL_POWER_CHAIN
+      STR_ZSRR_BIO_ENHANCEMENT:
+        - STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
     listOrder: 146050
   - name: STR_SYNDICATE_AGENT
     requiresBaseFunc: [INTLAB]
@@ -23638,6 +23664,8 @@ research:
         - STR_STAFF_037
       STR_COUNCIL_OF_EARTH:
         - STR_COUNCIL_POWER_CHAIN
+      STR_ZSRR_BIO_ENHANCEMENT:
+        - STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
     listOrder: 153070
   - name: STR_SYNDICATE_CEO_TRUEFORM_CORPSE
     requiresBaseFunc: [BIOLAB]
@@ -23744,6 +23772,8 @@ research:
         - STR_ZOMBIE_INFECTOR_TERRORIST
       STR_COUNCIL_OF_EARTH:
         - STR_COUNCIL_POWER_CHAIN
+      STR_ZSRR_BIO_ENHANCEMENT:
+        - STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
     listOrder: 153020
   - name: STR_MALE_MAGMA_REPRESENTATIVE
     requiresBaseFunc: [INTLAB]
@@ -23785,6 +23815,9 @@ research:
       - STR_STAFF_037
       - STR_STAFF_039
       - STR_STAFF_040
+    getOneFreeProtected:
+      STR_ZSRR_BIO_ENHANCEMENT:
+        - STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
     listOrder: 153560
   - name: STR_UAC_MILITARY
     requiresBaseFunc: [INTLAB]
@@ -24327,6 +24360,8 @@ research:
         - STR_STAFF_037
       STR_ZSRR:
         - STR_STORM
+      STR_ZSRR_BIO_ENHANCEMENT:
+        - STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
     listOrder: 152250
   - name: STR_CARLOS_TANAKA
     requiresBaseFunc: [INTLAB]
@@ -25780,6 +25815,8 @@ research:
         - STR_STAFF_033
       STR_MILESTONE_2:
         - STR_STAFF_037
+      STR_ZSRR_BIO_ENHANCEMENT:
+        - STR_ZSRR_BIO_ENHANCEMENT_ORIGINS
     listOrder: 150270
   - name: STR_NATASHA_MOROZOVA
     requiresBaseFunc: [INTLAB]
